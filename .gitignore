@@ -1,0 +1,14 @@
+/target/
+*.pdb
+/out/
+/harmony.exe
+Screenshot *.png
+/harmony logo.png
+/*Pngtree*
+/*.mp4
+/docs/DESIGN.md
+/docs/images/banner.webp
+/docs/images/clipboard.jpg
+/docs/images/dark.jpg
+/docs/images/discord.webp
+/docs/images/light.jpg
